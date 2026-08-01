@@ -1,0 +1,84 @@
+h1 {
+    color:brown;
+    text-align:center;
+    text-decoration: underline;
+}
+header {
+    background-color: rgb(237, 174, 97);
+     height:150px;
+      align-items:center;
+        padding:20px;
+}
+ul{
+      list-style-type: upper-roman;
+}
+nav{
+    height:60px;
+    background-color: rgb(222, 181, 132);;
+    color:white;
+    display:flex;
+    position:relative;
+    bottom:0;
+}
+h2{
+    text-align: center;
+    color:brown;
+}
+h3{
+    color:brown;
+}
+body{
+    background-color: blanchedalmond;
+}
+.sec2{
+    background-image: url("https://copilot.microsoft.com/th/id/BCO.27fd34e2-4836-4403-9143-496986df6697.png");
+  background-size: cover;
+  height:300px;
+  color:brown;
+  background-repeat: no-repeat;
+     background-position: center;
+  padding: 40px;
+  opacity:1;
+}
+footer{
+    background-color:  rgb(222, 181, 132);
+    color:brown;
+}
+.head2{
+background-color: #B49FCC;
+}
+.nav2{
+    background-color:#BDB4C7;
+}
+.body2{
+    background-color:#BDB4C7 ;
+}
+.heading1{
+    color:#412234;
+}
+.heading2{
+     color:#412234;
+     text-align: left;
+}
+.alldiv{
+    display:flex;
+    flex-wrap: wrap;
+
+}
+.backimg{
+    background-image: url("https://copilot.microsoft.com/th/id/BCO.e80d528e-4dfa-4a0d-8b5e-e7c88ca63759.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+   height:400px;
+  padding: 40px;
+  opacity:1;
+  color:#412234;
+  font-size: 20px;
+  font-weight: 600;
+}
+.footer2{
+    background-color:#B49FCC;
+    color:#412234;
+    height:150px;
+}
